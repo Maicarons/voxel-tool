@@ -49,9 +49,9 @@
     "renderer"
   ],
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "rimraf": "^6.0.1",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "@changesets/cli": "^3.2.0",
+    "rimraf": "^6.1.6",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   }
 }
